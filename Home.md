@@ -1,1 +1,3 @@
 Welcome to the BarberShopControl wiki!
+
+[Teste](https://github.com/viniciusdemoraess/BarberShopControl/wiki/_compare/4996332daad2d879e08ea020b44077ec50d248bb#diff-35eca4aeca41c938a5f2fe8a2e2b635801c85b46c942263ab751c4b6a9de0383)
